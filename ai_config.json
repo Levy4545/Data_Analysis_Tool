@@ -1,0 +1,11 @@
+{
+  "ai_provider": "gemini",
+  "openai_api_key": "YOUR_OPENAI_API_KEY_HERE",
+  "openai_model": "gpt-3.5-turbo",
+  "gemini_api_key": "YOUR_GEMINI_API_KEY_HERE",
+  "gemini_model": "gemini-1.5-flash",
+  "local_llm_url": "http://localhost:11434",
+  "local_llm_model": "llama2",
+  "fallback_to_patterns": true,
+  "max_context_length": 2000
+}
