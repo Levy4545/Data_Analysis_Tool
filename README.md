@@ -2,7 +2,7 @@
 
 ## XML Product Data Extraction and Analysis System
 
-A comprehensive Python-based system for extracting, analyzing, comparing, and tracking product data from multiple B2B XML feeds. The system supports multiple data providers (ProviderA and ProviderB), provides cross-reference matching, low movement tracking, and features an enhanced GUI for data management.
+A comprehensive Python-based system for extracting, analyzing, comparing, and tracking product data from multiple XML feeds. The system supports multiple data providers (ProviderA and ProviderB), provides cross-reference matching, low movement tracking, and features an enhanced GUI for data management.
 
 ---
 
